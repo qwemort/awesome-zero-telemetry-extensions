@@ -89,6 +89,7 @@ Chrome and Edge show raw JSON as plain text; Firefox has a built-in viewer. Exte
 | | Where data lives | Account needed | Free tier | Paid | Side panel / sidebar | Import from others | Encrypted sessions |
 |---|---|---|---|---|---|---|---|
 | **Session Buddy** | Local | No | ✅ | — | — | ✅ (own JSON format) ([formats](https://sessionbuddy.com/formats)) | — |
+| **[SessionSnap](https://microsoftedge.microsoft.com/addons/detail/bcikbamcmjeogcpedknmhdhhkjbohpca)** | Local | No | ✅ auto snapshots (15 min–2 h), three restore modes, closed-tab log, search, JSON import/export; snapshots kept 14 days | One-time Pro ¥19.9 (not a subscription): 365-day retention, daily backup file | No | ✅ Session Buddy, OneTab JSON | No |
 | **OneTab** | Local | No | ✅ | — | — | Text import | — |
 | **Toby** | Cloud | — | Up to 60 saved tabs ([source](https://toolradar.com/tools/toby/pricing)) | $6 per member / month (≈ $72 / year) ([source](https://toolradar.com/tools/toby/pricing)) | — | — | — |
 | **Workona** | Cloud | Yes | No permanent free plan ([source](https://toolradar.com/tools/workona/pricing)) | Custom pricing ([source](https://toolradar.com/tools/workona/pricing)) | — | — | — |
